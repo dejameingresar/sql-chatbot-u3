@@ -1,0 +1,14 @@
+{
+  "name": "sql-chatbot-u3",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Chatbot en lenguaje natural que consulta y modifica una base SQL",
+  "scripts": {
+    "test": "node tests/parser.test.js",
+    "start": "node local.js"
+  },
+  "dependencies": {
+    "alasql": "^4.17.1",
+    "express": "^4.21.2"
+  }
+}
