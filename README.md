@@ -46,6 +46,9 @@ Abre `http://localhost:3000`.
 
 ## Despliegue
 
+- Aplicación: https://sql-chatbot-u3.vercel.app/
+- Video: https://youtu.be/R3xLRxuVRDc
+
 Vercel detecta `index.html` como sitio estático y `api/chat.js` como función serverless. Cada push a `main` publica una versión nueva por la integración de Git.
 
 ## Estructura
